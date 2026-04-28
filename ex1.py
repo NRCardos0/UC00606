@@ -19,9 +19,9 @@ if ports_input == "":
 else:
     valid = True
     for char in ports_input:
-        if not (char.isdigit() or char == SEPARATOR)
+        if not (char.isdigit() or char == SEPARATOR):
             valid = False
-        if valid:
-            print("Entrada válida")
-        else:
-            print("Erro: apenas número e vírgulas são válidos.")
+    if valid:
+        print("Entrada válida")
+    else:
+        print("Erro: apenas número e vírgulas são válidos.")
